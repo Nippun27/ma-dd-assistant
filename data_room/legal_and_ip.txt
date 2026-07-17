@@ -1,0 +1,18 @@
+LEGAL & INTELLECTUAL PROPERTY DISCLOSURE (SAMPLE / SYNTHETIC — for testing only)
+Northwind Analytics Inc.
+
+INTELLECTUAL PROPERTY
+- Core analytics engine developed in-house; source code owned by the Company.
+- Two provisional patents filed (2024) covering the anomaly-detection method. Not yet granted.
+- Trademarks: "Northwind Analytics" registered; logo application pending.
+- Open-source usage: product includes MIT- and Apache-licensed libraries (permissive).
+  One GPL-licensed component is used in an internal tool only (not distributed).
+
+LITIGATION & DISPUTES
+- One pending dispute: a former contractor claims partial ownership of pre-2023 code.
+  Company believes the claim is without merit; no lawsuit filed as of the disclosure date.
+- No other litigation, regulatory actions, or government investigations disclosed.
+
+COMPLIANCE
+- SOC 2 Type I completed; Type II in progress.
+- Customer data processed under standard DPA; no known data breaches.

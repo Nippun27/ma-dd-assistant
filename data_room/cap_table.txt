@@ -1,0 +1,18 @@
+CAPITALIZATION TABLE (SAMPLE / SYNTHETIC — for testing only)
+Northwind Analytics Inc. — as of December 31, 2025
+
+Fully diluted shares outstanding: 10,000,000
+
+Ownership:
+- Jane Okafor (Founder & CEO): 4,200,000 shares (42.0%)
+- Raj Patel (Co-founder & CTO): 2,300,000 shares (23.0%)
+- Seed investors (Harbor Ventures): 1,500,000 shares (15.0%)
+- Series A investors (Crestline Capital): 1,200,000 shares (12.0%)
+- Employee option pool (granted): 600,000 options (6.0%)
+- Employee option pool (unallocated): 200,000 (2.0%)
+
+Preferences:
+- Series A: 1x non-participating liquidation preference.
+- Harbor Ventures holds a board seat and a pro-rata participation right.
+
+Note: Founder shares subject to 4-year vesting; CEO fully vested, CTO 75% vested.

@@ -1,0 +1,20 @@
+LITIGATION & DISPUTES DISCLOSURE (SAMPLE / SYNTHETIC — for testing only)
+Riverstone Logistics Inc.
+
+ACTIVE LITIGATION:
+1. Delaware Retail Group v. Riverstone Logistics (filed March 2025, Ohio state court).
+   - Claim: breach of a delivery services contract; plaintiff seeks $2.0M in damages
+     plus lost profits, alleging chronic late deliveries.
+   - Status: in discovery. Company disputes the claim but outside counsel assesses a
+     "reasonably possible" loss; no reserve has been recorded.
+
+2. Employment claim (filed January 2026): a former driver alleges wrongful termination
+   and unpaid overtime. Seeks class certification on behalf of ~40 drivers.
+   - Status: early stage. Potential exposure not yet estimable.
+
+REGULATORY:
+- The company received a DOT compliance inquiry in 2025 regarding hours-of-service
+  logging. No penalties assessed to date; corrective action underway.
+
+NOTE: The $2.0M contract lawsuit and the potential driver class action are the most
+significant contingent liabilities.

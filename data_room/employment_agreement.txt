@@ -1,0 +1,18 @@
+KEY EMPLOYEE AGREEMENT SUMMARY (SAMPLE / SYNTHETIC — for testing only)
+Northwind Analytics Inc.
+
+1. Raj Patel — Co-founder & CTO
+   - Base salary: $240,000
+   - Change-of-control clause: accelerated vesting of remaining options on acquisition.
+   - Non-compete: 12 months post-termination (enforceability varies by state).
+   - Considered a key-person dependency for the core analytics engine.
+
+2. Maria Gomez — VP Engineering
+   - Base salary: $210,000
+   - Retention bonus: $150,000 payable 12 months after any acquisition.
+   - Non-solicit: 12 months.
+
+3. General workforce: 45 full-time employees. No collective bargaining agreements.
+
+Risk note: The CTO and VP Engineering are jointly responsible for the proprietary
+model. Loss of either would materially affect the product roadmap.

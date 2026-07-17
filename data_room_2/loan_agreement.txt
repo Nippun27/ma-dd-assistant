@@ -1,0 +1,19 @@
+TERM LOAN AGREEMENT — SUMMARY (SAMPLE / SYNTHETIC — for testing only)
+Borrower: Riverstone Logistics Inc.   Lender: Midwest Commercial Bank
+
+1. FACILITY. $18,000,000 senior secured term loan. Matures December 2027.
+2. INTEREST. SOFR + 4.25%, currently ~9.1% all-in.
+3. SECURITY. Secured by all trucks, equipment, and receivables (first lien).
+
+4. FINANCIAL COVENANTS.
+   a. Maximum Leverage: Net Debt / EBITDA must not exceed 3.00x, tested quarterly.
+      - Current level (Q4 2025): 2.90x — within 0.10x of breach.
+   b. Minimum Fixed Charge Coverage Ratio: at least 1.20x.
+      - Current level: 1.22x — narrow headroom.
+
+5. CHANGE OF CONTROL. A change of control is an event of default unless the lender
+   consents in writing in advance; consent may be conditioned on repayment.
+
+6. CROSS-DEFAULT. Default under any other debt over $500,000 triggers default here.
+
+NOTE: Covenant headroom is very tight; a modest EBITDA decline could cause a breach.

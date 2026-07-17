@@ -1,0 +1,20 @@
+MASTER SERVICES AGREEMENT (SAMPLE / SYNTHETIC — for testing only)
+Between: Northwind Analytics Inc. ("Provider") and Acme Corp ("Customer")
+Effective Date: January 1, 2024
+
+1. TERM. Initial term of two (2) years, auto-renewing for successive one-year terms
+   unless either party gives 90 days' notice.
+
+2. FEES. $7,400,000 annually, invoiced quarterly. Net 30 payment terms.
+
+3. TERMINATION FOR CONVENIENCE. Customer may terminate with 60 days' written notice.
+
+4. CHANGE OF CONTROL. If Provider undergoes a change of control (including acquisition
+   or sale of substantially all assets), Customer may terminate this Agreement within
+   30 days of notice of such change, without penalty.
+
+5. EXCLUSIVITY. Provider grants Customer most-favored-pricing across the analytics category.
+
+6. SLA. 99.9% uptime; service credits apply for breaches.
+
+7. LIABILITY. Provider's aggregate liability capped at fees paid in the prior 12 months.

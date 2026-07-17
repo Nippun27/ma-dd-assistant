@@ -1,0 +1,16 @@
+TARGET COMPANY: Riverstone Logistics Inc. — Company Overview
+(SAMPLE / SYNTHETIC DATA — for testing only)
+
+Business: Regional freight and last-mile delivery operator serving the US Midwest.
+Founded 2016. Headquarters in Columbus, Ohio. ~180 employees, 90 owned trucks.
+
+Model: Contracts with mid-sized retailers for scheduled and on-demand delivery.
+Revenue is spread across ~30 customers with no single customer above 15% of revenue.
+
+FINANCIAL REPORTING STATUS:
+- The company has NOT completed audited financial statements for FY2025.
+- Only unaudited management accounts are available, and FY2024 audit was qualified.
+- The buyer should treat all financial figures as preliminary until audit completion.
+
+Growth: Revenue roughly flat year over year; margins under pressure from rising fuel
+and driver wage costs. Management is pursuing a fleet-financing refinancing.

@@ -1,0 +1,6 @@
+.venv/
+.chroma/
+uploaded_room/
+__pycache__/
+.streamlit/secrets.toml
+output/

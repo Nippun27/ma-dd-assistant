@@ -1,0 +1,21 @@
+TARGET COMPANY: Northwind Analytics Inc. — Financial Summary (Unaudited)
+(SAMPLE / SYNTHETIC DATA — for testing only)
+
+Fiscal Year 2025
+- Total revenue: $12.4M (up 40% from $8.9M in FY2024)
+- Gross margin: 78%
+- Operating income: $1.1M
+- Cash on hand: $3.2M
+- Total debt: $2.0M term loan (matures 2028, 8% fixed)
+
+Revenue concentration:
+- Acme Corp accounts for 60% of total revenue ($7.4M).
+- The next four customers combined account for 25%.
+- Remaining 15% spread across 40+ small accounts.
+
+Deferred revenue: $2.1M (annual prepaid SaaS contracts).
+Accounts receivable: $1.8M, of which $1.1M is from Acme Corp.
+
+Notes:
+- Revenue growth driven largely by expansion within the Acme Corp account.
+- No revenue recognized from customers outside North America.
